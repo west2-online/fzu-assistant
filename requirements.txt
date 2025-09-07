@@ -1,6 +1,6 @@
 zhipuai==2.1.5.20250106          # 智谱AI主SDK
 langchain-core==0.3.34           # LangChain核心组件
-langchain-community==0.3.17     # LangChain社区扩展
+langchain-community==0.3.27     # LangChain社区扩展
 langgraph==0.2.70                # 流程编排工具
 python-dotenv==1.0.1             # 环境变量管理
 httpx==0.28.1                    # HTTP客户端（zhipuai的底层依赖）
